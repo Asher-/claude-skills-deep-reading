@@ -1,5 +1,5 @@
 ---
-name: reading-analyze-text
+name: analyze-text
 description: Use when deeply comprehending a complex text — paper, specification, book chapter, codebase, legal document, or long documentation. Triggers on requests like "read this carefully", "analyze this paper", "understand this spec", "what does this document really say", or any task requiring thorough multi-pass reading rather than skimming or summarization.
 ---
 
